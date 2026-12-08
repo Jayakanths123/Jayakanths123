@@ -17,7 +17,7 @@
 - 🔭 Building microservices with **Spring Boot, OpenFeign and Kafka**
 - 🤖 Exploring **AI agents with LangGraph** and **ML with PyTorch and scikit-learn**
 - 🛡️ Interested in network security analysis with **Zeek**
-- 🌱 Currently learning: *(add what you're learning)*
+- 🌱 Currently learning: CyberSecurity
 - 📫 Reach me at **Sjayakanth8@gmail.com**
 
 ## 🛠 Tech Stack
